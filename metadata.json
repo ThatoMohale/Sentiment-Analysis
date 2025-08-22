@@ -1,0 +1,5 @@
+{
+  "name": "Your AI Sentiment Analysis",
+  "description": "An advanced sentiment analysis tool powered by the Gemini API. It accepts text via direct input, batch paste, or file upload (CSV, JSON, TXT) and provides detailed sentiment classification, confidence scores, keyword extraction, and visualizations.",
+  "requestFramePermissions": []
+}
